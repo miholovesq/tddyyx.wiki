@@ -8,5 +8,6 @@ TDD＋モブプログラミングでワイワイする会（TDDワイワイ会�
 - [固定のフォーマット](https://github.com/miholovesq/tddyyx/wiki/%E5%9B%BA%E5%AE%9A%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 - おかわり
 - [失敗の成功](https://github.com/miholovesq/tddyyx/wiki/%E5%A4%B1%E6%95%97%E3%81%AE%E6%88%90%E5%8A%9F)
+- [ワイワイ]()
 - 螺旋階段
 - 体験
