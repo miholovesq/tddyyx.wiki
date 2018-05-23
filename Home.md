@@ -3,7 +3,7 @@ Welcome to the tddyyx wiki!
 TDD＋モブプログラミングでワイワイする会（TDDワイワイ会、tddyyχ）のパターンを記述していきます。
 まだwip
 
-- [さわやかな敗北](https://github.com/miholovesq/tddyyx/wiki/%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B%E3%81%AA%E6%95%97%E5%8C%97)
+- [[さわやかな敗北]]
 - [鉄は熱いうちに打て](https://github.com/miholovesq/tddyyx/wiki/%E9%89%84%E3%81%AF%E7%86%B1%E3%81%84%E3%81%86%E3%81%A1%E3%81%AB%E6%89%93%E3%81%A6)
 - [固定のフォーマット](https://github.com/miholovesq/tddyyx/wiki/%E5%9B%BA%E5%AE%9A%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 - [おかわり](https://github.com/miholovesq/tddyyx/wiki/%E3%81%8A%E3%81%8B%E3%82%8F%E3%82%8A)
